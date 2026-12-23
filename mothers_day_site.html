@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>روز مادر مبارک ❤️</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Tahoma, Arial, sans-serif;
+      color: #633b4b;
+      background: linear-gradient(135deg, #fff0f4, #ffe1eb 48%, #fff7e8);
+      display: grid;
+      place-items: center;
+      padding: 22px;
+      overflow-x: hidden;
+    }
+    .card {
+      width: min(680px, 100%);
+      text-align: center;
+      background: rgba(255,255,255,.88);
+      border: 2px solid #ffd0df;
+      border-radius: 30px;
+      padding: 36px 25px;
+      box-shadow: 0 18px 55px rgba(153, 74, 105, .15);
+      position: relative;
+    }
+    .flower { font-size: 58px; margin-bottom: 8px; }
+    h1 { color: #c34f79; font-size: clamp(30px, 7vw, 48px); margin: 8px 0 14px; }
+    .subtitle { font-size: 19px; line-height: 2; margin: 0 auto 22px; max-width: 520px; }
+    .message {
+      background: #fff3f6;
+      border-radius: 20px;
+      padding: 20px;
+      line-height: 2.2;
+      font-size: 18px;
+      margin: 22px 0;
+      border: 1px dashed #e9a6bd;
+    }
+    button {
+      border: 0;
+      border-radius: 999px;
+      padding: 14px 25px;
+      background: #c34f79;
+      color: white;
+      font: bold 16px Tahoma, sans-serif;
+      cursor: pointer;
+      box-shadow: 0 7px 18px rgba(195,79,121,.25);
+    }
+    button:hover { background: #a83b64; transform: translateY(-2px); }
+    #surprise { display: none; color: #b43e6d; font-size: 21px; line-height: 2; margin-top: 20px; }
+    .signature { margin-top: 26px; color: #9c7181; font-size: 14px; }
+    .hearts { font-size: 25px; letter-spacing: 8px; margin-top: 15px; }
+    @media (max-width: 480px) { .card { padding: 28px 17px; } .subtitle, .message { font-size: 16px; } }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="flower">💐</div>
+    <h1>روز مادر مبارک</h1>
+    <p class="subtitle">برای مهربان‌ترین فرشته‌ی زندگی‌ام؛ مامان عزیزم ❤️</p>
+
+    <section class="message">
+      مامان جان،<br>
+      ممنونم برای تمام مهربانی‌ها، زحمت‌ها و لبخندهایت.<br>
+      دوستت دارم؛ بیشتر از تمام گل‌های دنیا! 🌷
+    </section>
+
+    <button onclick="showSurprise()">یک پیام ویژه برای مامان 💝</button>
+    <div id="surprise">
+      مامان عزیزم،<br>
+      تو قشنگ‌ترین هدیه‌ی خدا برای منی.<br>
+      همیشه سالم، شاد و خندان باشی! ❤️
+    </div>
+
+    <div class="hearts">🌸 💗 🌷 💗 🌸</div>
+    <div class="signature">با عشق، از طرف فرزندت</div>
+  </main>
+
+  <script>
+    function showSurprise() {
+      document.getElementById('surprise').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
